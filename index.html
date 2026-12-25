@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merry Christmas, My Luu 🎄 — Para ti, con todo mi amor</title>
+  <meta name="description" content="Una carta de Navidad hecha a mano para Luu: Dudu, Bubu, nieve, luces y todo el amor de Erasmo.">
+  <meta name="theme-color" content="#0D261E">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%23551322'/%3E%3Cpath%20d='M32%2054C32%2054%2012%2041%2012%2026c0-7%205.5-12%2012-12%204%200%207%202%208%205%201-3%204-5%208-5%206.5%200%2012%205%2012%2012%200%2015-20%2028-20%2028Z'%20fill='%23F3D9A4'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#carta">Ir directo a la cartita</a>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       SPRITE DE SÍMBOLOS Y GRADIENTES (SVG reutilizable, sin JS)
+       ══════════════════════════════════════════════════════════════ -->
+  <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- Gradientes compartidos -->
+      <linearGradient id="g-moon" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFF6DC"/><stop offset="1" stop-color="#D9B77A"/>
+      </linearGradient>
+      <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#F7E6BC"/><stop offset=".48" stop-color="#D4AB64"/><stop offset="1" stop-color="#A2763A"/>
+      </linearGradient>
+      <linearGradient id="g-gold-2" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#F1D9A6"/><stop offset="1" stop-color="#B98C4E"/>
+      </linearGradient>
+      <linearGradient id="g-wine-bow" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#A93750"/><stop offset=".55" stop-color="#7A1C2F"/><stop offset="1" stop-color="#4A0D1B"/>
+      </linearGradient>
+      <linearGradient id="g-wine-bow-hi" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#D06A7C"/><stop offset="1" stop-color="#8A2539"/>
+      </linearGradient>
+      <linearGradient id="g-gift-wine" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#8C2438"/><stop offset="1" stop-color="#52101D"/>
+      </linearGradient>
+      <linearGradient id="g-gift-wine-lid" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#A93850"/><stop offset="1" stop-color="#6A1626"/>
+      </linearGradient>
+      <linearGradient id="g-gift-green" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#275B47"/><stop offset="1" stop-color="#113224"/>
+      </linearGradient>
+      <linearGradient id="g-gift-green-lid" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#32705A"/><stop offset="1" stop-color="#1B4534"/>
+      </linearGradient>
+      <linearGradient id="g-gift-cream" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FBF1DC"/><stop offset="1" stop-color="#E5D0A9"/>
+      </linearGradient>
+      <linearGradient id="g-gift-cream-lid" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FFFAF0"/><stop offset="1" stop-color="#EEDBB8"/>
+      </linearGradient>
+      <linearGradient id="g-gift-rose" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#F0C4BB"/><stop offset="1" stop-color="#B76F6B"/>
+      </linearGradient>
+      <radialGradient id="g-shadow" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="g-candle-wax" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#E9D2A6"/><stop offset=".35" stop-color="#FFF6E2"/><stop offset=".7" stop-color="#F4E2BF"/><stop offset="1" stop-color="#D9BC8B"/>
+      </linearGradient>
+      <linearGradient id="g-candle-brass" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#8E6A36"/><stop offset=".4" stop-color="#F0D9A4"/><stop offset=".65" stop-color="#C79E5B"/><stop offset="1" stop-color="#7C5A2C"/>
+      </linearGradient>
+      <linearGradient id="g-flame" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#FF9E45"/><stop offset=".55" stop-color="#FFD27A"/><stop offset="1" stop-color="#FFF3C4"/>
+      </linearGradient>
+      <radialGradient id="g-flame-glow" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#FFD27A" stop-opacity=".55"/><stop offset=".5" stop-color="#FFB35C" stop-opacity=".18"/><stop offset="1" stop-color="#FFB35C" stop-opacity="0"/>
+      </radialGradient>
+
+      <!-- Recorte en cola de milano para las cintas de los deseos -->
+      <mask id="ribbon-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="80" height="64">
+        <rect width="80" height="64" fill="#fff"/>
+        <path d="M16.97 1.37 9.31 5.03 17.67 12.67Z M70.69 5.03 63.03 1.37 62.33 12.67Z" fill="#000"/>
+      </mask>
+
+      <!-- Estrella / destello -->
+      <symbol id="i-sparkle" viewBox="0 0 24 24">
+        <path d="M12 0c1.2 8.2 3.8 10.8 12 12-8.2 1.2-10.8 3.8-12 12-1.2-8.2-3.8-10.8-12-12C8.2 10.8 10.8 8.2 12 0Z" fill="currentColor"/>
+      </symbol>
+
+      <!-- Corazón -->
+      <symbol id="i-heart" viewBox="0 0 24 24">
+        <path d="M12 21.1C12 21.1 2.9 15.9 2.9 9.2c0-3.2 2.4-5.6 5.4-5.6 1.7 0 3 1 3.7 2.3.7-1.3 2-2.3 3.7-2.3 3 0 5.4 2.4 5.4 5.6 0 6.7-9.1 11.9-9.1 11.9Z" fill="currentColor"/>
+      </symbol>
+
+      <!-- Copo de nieve lineal -->
+      <symbol id="i-snow" viewBox="0 0 48 48">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M24 4v40M6.7 14l34.6 20M6.7 34l34.6-20"/>
+          <path d="M24 11l-4.5-4M24 11l4.5-4M24 37l-4.5 4M24 37l4.5 4M10.2 17.5l-1-5.8M10.2 17.5l5.8-1M37.8 30.5l1 5.8M37.8 30.5l-5.8 1M10.2 30.5l1 5.8M10.2 30.5l5.8 1M37.8 17.5l-1-5.8M37.8 17.5l-5.8-1"/>
+        </g>
+      </symbol>
+
+      <!-- Acebo (hojas + bayas) -->
+      <symbol id="i-holly" viewBox="0 0 64 36">
+        <g fill="var(--holly-leaf, #1F4D3B)">
+          <path d="M30.5 24C26 13 16 6 3 6c1 7 6 16 19 19 4 1 6.5.5 8.5-1Z"/>
+          <path d="M33.5 24C38 13 48 6 61 6c-1 7-6 16-19 19-4 1-6.5.5-8.5-1Z"/>
+          <path d="M31 26c-7 0-14 2-20 6.5 8 1 16-1.5 20-4.5Z" opacity=".85"/>
+          <path d="M33 26c7 0 14 2 20 6.5-8 1-16-1.5-20-4.5Z" opacity=".85"/>
+        </g>
+        <g fill="none" stroke="var(--holly-vein, rgba(255,255,255,.3))" stroke-width=".8" stroke-linecap="round">
+          <path d="M28 22.5C21 17.5 13 12 6.5 8.5M36 22.5C43 17.5 51 12 57.5 8.5"/>
+        </g>
+        <g fill="var(--holly-berry, #9B2436)">
+          <circle cx="32" cy="26" r="3.4"/><circle cx="27" cy="29.4" r="2.9"/><circle cx="37" cy="29.4" r="2.9"/>
+        </g>
+        <g fill="#fff" opacity=".45">
+          <circle cx="31" cy="24.9" r=".9"/><circle cx="26.1" cy="28.4" r=".8"/><circle cx="36.1" cy="28.4" r=".8"/>
+        </g>
+      </symbol>
+
+      <!-- Ramita de pino (generada y estilizada) -->
+      <symbol id="i-pine" viewBox="8 22 320 224">
+        <path d="M14 176Q150 196 306 46" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" opacity=".9"/>
+        <path d="M30.4 177.8Q49 147 76.9 132M30.4 177.8Q37.5 213 58.7 236.6M50.3 178.3Q62.3 146.4 85.8 127.4M50.3 178.3Q66.5 208.4 92.3 224M60.3 177.9Q73.5 147.4 97.3 130.1M60.3 177.9Q71 209.4 93.4 228.5M70.3 177.1Q75.4 145.1 93.7 123M70.3 177.1Q85.1 205.9 109.3 221.3M90.6 174.1Q99.1 144.7 118.8 126.1M90.6 174.1Q104.1 201.6 126.7 216.5M100.8 171.9Q101.8 142.2 116 120M100.8 171.9Q117.6 196.5 141.4 207.7M111.1 169.3Q114.4 140.7 129.8 120.3M111.1 169.3Q130.6 190.6 155 198M131.8 162.8Q129.6 135.8 140.1 114.3M131.8 162.8Q149.5 183.3 172.2 190.9M142.2 158.9Q142.4 132.7 154.3 112.8M142.2 158.9Q161.9 176.2 184.7 180.5M152.7 154.5Q154.1 129.2 166.5 110.6M152.7 154.5Q168.5 174.3 189.5 182.2M173.8 144.5Q171.7 121 180.6 102.2M173.8 144.5Q192.9 158.2 213.7 160.1M184.4 138.8Q183.5 116.1 193 98.5M184.4 138.8Q200.2 155.1 219.5 160.3M195.1 132.7Q189.2 111.7 194.1 93.1M195.1 132.7Q212.3 146 231.4 148.5M216.6 119.1Q214.1 99.2 221.2 83M216.6 119.1Q231.7 132.3 249.1 135.5M227.4 111.7Q220.8 93.7 223.8 77.1M227.4 111.7Q243.5 122.1 260.4 122.9M238.3 103.8Q233.8 86.1 238.4 70.6M238.3 103.8Q254.7 111.9 270.8 110.7M260.3 86.7Q253.5 71.7 255 57.2M260.3 86.7Q274.7 94.7 289.2 94.3M271.3 77.5Q266.5 62.6 269.5 49.2M271.3 77.5Q285.7 83.5 299.4 81.6M282.4 67.8Q278.6 53.6 282 41.1M282.4 67.8Q294.7 75.9 307.7 76.6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" opacity=".85"/>
+        <path d="M40.3 178.3Q50.3 144.7 73.1 123.6M40.3 178.3Q52 211.3 75.7 231.2M80.4 175.8Q87.7 145.2 107 125.1M80.4 175.8Q98.8 201.4 124.3 212.6M121.4 166.3Q125.9 138.7 141.8 119.7M121.4 166.3Q136.5 189.8 158.7 200.9M163.2 149.7Q158.7 125.7 166.1 105.4M163.2 149.7Q181 166.4 202.1 171.1M205.8 126.1Q202.2 105.5 208.7 88.2M205.8 126.1Q223.8 136.8 242.3 136.8M249.3 95.4Q245.8 78.4 250.9 63.9M249.3 95.4Q263.1 105.9 278.4 107.6M293.6 57.7Q287.1 45.5 287.6 33.3M293.6 57.7Q306 63.7 318.2 62.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity=".5"/>
+      </symbol>
+
+      <!-- Separador ornamental con acebo -->
+      <symbol id="i-divider" viewBox="0 0 360 30">
+        <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+          <path d="M0 15h112M248 15h112" opacity=".55"/>
+          <path d="M122 11.5l6 3.5-6 3.5M238 11.5l-6 3.5 6 3.5" opacity=".85"/>
+        </g>
+        <use href="#i-holly" x="150" y="-2" width="60" height="34"/>
+      </symbol>
+
+      <!-- Lazo vino para el arco -->
+      <symbol id="i-bow" viewBox="0 0 140 96">
+        <g stroke="#3D0B16" stroke-opacity=".35" stroke-width="1">
+          <path d="M64 36C48 16 22 14 16 34c-4 14 18 18 46 10Z" fill="url(#g-wine-bow)"/>
+          <path d="M76 36C92 16 118 14 124 34c4 14-18 18-46 10Z" fill="url(#g-wine-bow)"/>
+          <path d="M64 42c-8 16-21 28-39 34l17 8c15-8 25-21 30-36Z" fill="url(#g-wine-bow)"/>
+          <path d="M76 42c8 16 21 28 39 34l-17 8c-15-8-25-21-30-36Z" fill="url(#g-wine-bow)"/>
+        </g>
+        <path d="M62 36C50 22 32 20 22 26c8 9 24 14 40 10Z" fill="url(#g-wine-bow-hi)" opacity=".75"/>
+        <path d="M78 36c12-14 30-16 40-10-8 9-24 14-40 10Z" fill="url(#g-wine-bow-hi)" opacity=".75"/>
+        <rect x="58" y="28" width="24" height="22" rx="8" fill="url(#g-wine-bow)" stroke="#3D0B16" stroke-opacity=".4"/>
+        <ellipse cx="66" cy="35" rx="5" ry="3" fill="#fff" opacity=".2"/>
+      </symbol>
+
+      <!-- Pino silueteado para el paisaje -->
+      <symbol id="i-fir" viewBox="-34 0 68 116">
+        <rect x="-4" y="86" width="8" height="30" fill="currentColor"/>
+        <path d="M0 0 22 38H10L30 68H15L33 94H-33L-15 68H-30L-10 38H-22Z" fill="currentColor"/>
+      </symbol>
+
+      <!-- Iconos de los deseos -->
+      <symbol id="i-hug" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 8.5c1.2-1.2 2.5-2.7 2.5-4.5A4.4 4.4 0 0 0 15 0c-1.4 0-2.4.4-3.6 1.6C10.2.4 9.2 0 7.8 0A4.4 4.4 0 0 0 3.4 4c0 1.8 1.3 3.3 2.5 4.5L12 14.5Z" transform="translate(1.7 3) scale(.8)"/>
+          <path d="M19 14c1-1 2-2.1 2-3.6a3.4 3.4 0 0 0-3.4-3.4c-1.1 0-1.9.3-2.8 1.3-1-1-1.8-1.3-2.8-1.3A3.4 3.4 0 0 0 8.6 10.4c0 1.5 1 2.6 2 3.6l4.2 4.2Z" transform="translate(4.2 3.3) scale(.72)"/>
+        </g>
+      </symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="7" width="18" height="13" rx="2.6"/>
+          <path d="M8.2 7l1.3-2.3h5L15.8 7"/>
+          <circle cx="12" cy="13.5" r="3.5"/>
+          <path d="M17.4 10.3h.01"/>
+        </g>
+      </symbol>
+      <symbol id="i-kiss" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 10.2c-1.8-2.2-4.6-2-6-.2-1 1.4-.6 3 .7 4.4 1.7 1.8 3.6 3 5.3 4.3 1.7-1.3 3.6-2.5 5.3-4.3 1.3-1.4 1.7-3 .7-4.4-1.4-1.8-4.2-2-6 .2Z"/>
+          <path d="M6.3 13.7c1.9.7 3.8.9 5.7.9s3.8-.2 5.7-.9"/>
+          <path d="M19 4.2c.2 1 .7 1.5 1.8 1.8-1.1.3-1.6.8-1.8 1.8-.2-1-.7-1.5-1.8-1.8 1.1-.3 1.6-.8 1.8-1.8Z" stroke-width="1.2"/>
+        </g>
+      </symbol>
+      <symbol id="i-plane" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21.2 3.3 2.9 10.2c-.9.3-.9 1.5 0 1.8l7.1 2.4 2.4 7.1c.3.9 1.5.9 1.8 0l7-18.2Z"/>
+          <path d="M10 14.4 21.2 3.3"/>
+        </g>
+      </symbol>
+      <symbol id="i-tree" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2.8 7 9.7h2.9L5.7 15.4h4L6.2 20.2h11.6l-3.5-4.8h4l-4.2-5.7H17L12 2.8Z"/>
+          <path d="M12 20.2v1.6"/>
+        </g>
+      </symbol>
+      <symbol id="i-home" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2.8 11.3 12 3.4l9.2 7.9"/>
+          <path d="M5.4 9.8V20h13.2V9.8"/>
+          <path d="M12 17.3c-1.8-1.3-3-2.4-3-3.8 0-1 .7-1.7 1.6-1.7.6 0 1.1.3 1.4.7.3-.4.8-.7 1.4-.7.9 0 1.6.7 1.6 1.7 0 1.4-1.2 2.5-3 3.8Z"/>
+        </g>
+      </symbol>
+
+      <!-- Regalito (icono) -->
+      <symbol id="i-gift" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3.5" y="8" width="17" height="4" rx="1"/>
+          <path d="M5 12v7.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V12M12 8v12.5"/>
+          <path d="M12 8C10.8 5.2 8.8 3.6 7 4.4 5.3 5.2 6 7.4 8 8h4Zm0 0c1.2-2.8 3.2-4.4 5-3.6 1.7.8 1 3-1 3.6h-4Z"/>
+        </g>
+      </symbol>
+
+      <!-- Esquinero ornamental para la carta -->
+      <symbol id="i-corner" viewBox="0 0 64 64">
+        <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+          <path d="M63 3H20C10.6 3 3 10.6 3 20V63"/>
+          <path d="M53 11H22C15.9 11 11 15.9 11 22V53" stroke-width=".8" opacity=".6"/>
+        </g>
+        <g fill="currentColor" opacity=".9">
+          <path d="M22 22c7-1 11-5 12-12-7 1-11 5-12 12Z"/>
+          <path d="M22 22c1 7 5 11 12 12-1-7-5-11-12-12Z"/>
+          <circle cx="22" cy="22" r="1.6"/>
+        </g>
+      </symbol>
+
+      <!-- Bombilla navideña -->
+      <g id="i-bulb">
+        <circle cx="0" cy="22" r="26" fill="currentColor" opacity=".12"/>
+        <circle cx="0" cy="22" r="15" fill="currentColor" opacity=".16"/>
+        <rect x="-4.6" y="-1" width="9.2" height="8.5" rx="1.8" fill="#3A2A20"/>
+        <rect x="-4.6" y="5.8" width="9.2" height="2.4" rx="1.2" fill="#5C4332"/>
+        <path d="M-4.6 8C-11.5 14-12.5 26 0 34 12.5 26 11.5 14 4.6 8Z" fill="currentColor"/>
+        <ellipse cx="-3.6" cy="17" rx="2.2" ry="5" fill="#fff" opacity=".5"/>
+      </g>
+    </defs>
+  </svg>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECCIÓN 1 · PORTADA NAVIDEÑA
+         ══════════════════════════════════════════════════════════════ -->
+    <header class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="bokeh bokeh--1"></span>
+        <span class="bokeh bokeh--2"></span>
+        <span class="bokeh bokeh--3"></span>
+        <span class="bokeh bokeh--4"></span>
+        <svg class="sparkle sp--1"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--2"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--3"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--4"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--5"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--6"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--7"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--8"><use href="#i-sparkle"/></svg>
+      </div>
+
+      <!-- Nieve de la nochebuena (tres capas de profundidad, CSS puro) -->
+      <div class="snow" aria-hidden="true">
+        <div class="snow__sway">
+          <span class="snow__layer snow__layer--far"></span>
+          <span class="snow__layer snow__layer--mid"></span>
+          <span class="snow__layer snow__layer--near"></span>
+        </div>
+      </div>
+
+      <!-- Guirnalda de luces cálidas -->
+      <svg class="lights" viewBox="0 0 1440 130" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+        <path class="lights__wire" d="M0 8Q240 150 480 8Q720 150 960 8Q1200 150 1440 8" fill="none" stroke-width="2.4"/>
+        <g class="lights__bulbs">
+          <use href="#i-bulb" class="bulb b-amber" transform="translate(72 44)"/>
+          <use href="#i-bulb" class="bulb b-cream" transform="translate(144 68)"/>
+          <use href="#i-bulb" class="bulb b-rose" transform="translate(240 79)"/>
+          <use href="#i-bulb" class="bulb b-gold" transform="translate(336 68)"/>
+          <use href="#i-bulb" class="bulb b-cream" transform="translate(408 44)"/>
+          <use href="#i-bulb" class="bulb b-rose" transform="translate(552 44)"/>
+          <use href="#i-bulb" class="bulb b-gold" transform="translate(624 68)"/>
+          <use href="#i-bulb" class="bulb b-amber" transform="translate(720 79)"/>
+          <use href="#i-bulb" class="bulb b-gold" transform="translate(816 68)"/>
+          <use href="#i-bulb" class="bulb b-cream" transform="translate(888 44)"/>
+          <use href="#i-bulb" class="bulb b-amber" transform="translate(1032 44)"/>
+          <use href="#i-bulb" class="bulb b-rose" transform="translate(1104 68)"/>
+          <use href="#i-bulb" class="bulb b-cream" transform="translate(1200 79)"/>
+          <use href="#i-bulb" class="bulb b-gold" transform="translate(1296 68)"/>
+          <use href="#i-bulb" class="bulb b-amber" transform="translate(1368 44)"/>
+        </g>
+      </svg>
+
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow anim" style="--d:.1s">
+            <svg class="eyebrow__spark" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            Una pequeña historia de Navidad
+            <svg class="eyebrow__spark" aria-hidden="true"><use href="#i-sparkle"/></svg>
+          </p>
+
+          <p class="hero__script anim" style="--d:.25s">Esta Navidad tengo algo para ti...</p>
+
+          <h1 class="hero__title anim" style="--d:.4s">
+            Para la persona <em class="accent">más bonita</em> de mi mundo.
+          </h1>
+
+          <p class="hero__name anim" style="--d:.55s">
+            <span class="hero__name-grad">Luu</span>
+            <span class="hero__heart" aria-hidden="true">❤️</span>
+          </p>
+
+          <div class="hero__cta anim" style="--d:.7s">
+            <a class="btn btn--gold" href="#navidad">
+              <span class="btn__label">Abrir mi regalito 🎁</span>
+              <span class="btn__shine" aria-hidden="true"></span>
+            </a>
+            <p class="hero__note">Ábrelo despacio. Lo hice pensando en ti.</p>
+          </div>
+        </div>
+
+        <div class="hero__visual anim anim--visual" style="--d:.45s">
+          <span class="hero__halo" aria-hidden="true"></span>
+
+          <svg class="moon" viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M42 6C27 9 15 21 15 36c0 13 10 22 23 22 4.5 0 9-1.3 12.7-3.7C36.5 52.5 27 41.5 27 29.5 27 19.5 33 10.5 42 6Z" fill="url(#g-moon)"/>
+          </svg>
+
+          <svg class="sparkle sp--v1" aria-hidden="true"><use href="#i-sparkle"/></svg>
+          <svg class="sparkle sp--v2" aria-hidden="true"><use href="#i-sparkle"/></svg>
+          <svg class="sparkle sp--v3" aria-hidden="true"><use href="#i-sparkle"/></svg>
+
+          <figure class="arch hero__arch">
+            <div class="arch__ring">
+              <div class="arch__mat">
+                <img src="images/95b7123620950b2a9cfdea9afaa395dc.jpg" width="1080" height="1350" alt="Dudu, el osito marrón, y Bubu, el osito blanco, con gorritos de Papá Noel y bufandas navideñas, sentados juntos en la nieve." fetchpriority="high" decoding="async">
+              </div>
+            </div>
+            <svg class="arch__bow" viewBox="0 0 140 96" aria-hidden="true"><use href="#i-bow"/></svg>
+            <div class="hero__tag" aria-hidden="true"><span>Para</span><strong>Luu</strong></div>
+            <svg class="hero__gifts" viewBox="0 0 300 200" aria-hidden="true">
+              <ellipse cx="152" cy="186" rx="140" ry="13" fill="url(#g-shadow)"/>
+
+              <!-- Regalo grande de vino -->
+              <g>
+                <rect x="96" y="68" width="118" height="112" rx="3" fill="url(#g-gift-wine)"/>
+                <rect x="186" y="71" width="25" height="106" rx="2" fill="#000" opacity=".14"/>
+                <g fill="#F1D9A6" opacity=".38">
+                  <circle cx="110" cy="86" r="1.7"/><circle cx="126" cy="86" r="1.7"/><circle cx="180" cy="86" r="1.7"/><circle cx="198" cy="86" r="1.7"/>
+                  <circle cx="118" cy="104" r="1.7"/><circle cx="182" cy="104" r="1.7"/><circle cx="198" cy="104" r="1.7"/>
+                  <circle cx="110" cy="122" r="1.7"/><circle cx="126" cy="122" r="1.7"/><circle cx="180" cy="122" r="1.7"/><circle cx="198" cy="122" r="1.7"/>
+                  <circle cx="118" cy="140" r="1.7"/><circle cx="182" cy="140" r="1.7"/><circle cx="198" cy="140" r="1.7"/>
+                  <circle cx="110" cy="158" r="1.7"/><circle cx="126" cy="158" r="1.7"/><circle cx="180" cy="158" r="1.7"/><circle cx="198" cy="158" r="1.7"/>
+                </g>
+                <rect x="143" y="68" width="24" height="112" fill="url(#g-gold)"/>
+                <path d="M143 68v112M167 68v112" stroke="#8E6A34" stroke-opacity=".45" stroke-width="1"/>
+                <rect x="88" y="48" width="134" height="24" rx="4" fill="url(#g-gift-wine-lid)"/>
+                <rect x="88" y="68" width="134" height="4" fill="#2E0710" opacity=".35"/>
+                <rect x="143" y="48" width="24" height="24" fill="url(#g-gold)"/>
+                <path d="M143 48v24M167 48v24" stroke="#8E6A34" stroke-opacity=".45" stroke-width="1"/>
+                <ellipse cx="155" cy="50" rx="17" ry="4" fill="url(#g-shadow)" opacity=".55"/>
+                <!-- Lazo dorado -->
+                <g transform="translate(155 48)">
+                  <path d="M-2 4C-16-22-50-26-55-6c-4 15 20 21 53 12Z" fill="url(#g-gold)" stroke="#8E6A34" stroke-opacity=".5"/>
+                  <path d="M2 4C16-22 50-26 55-6c4 15-20 21-53 12Z" fill="url(#g-gold)" stroke="#8E6A34" stroke-opacity=".5"/>
+                  <path d="M-3 8C-11 24-23 35-40 43l16 6c14-9 24-23 30-37Z" fill="url(#g-gold)" stroke="#8E6A34" stroke-opacity=".5"/>
+                  <path d="M3 8C11 24 23 35 40 43L24 49C10 40 0 26-6 12Z" fill="url(#g-gold)" stroke="#8E6A34" stroke-opacity=".5"/>
+                  <path d="M-36-14c8-6 22-6 30 2M36-14c-8-6-22-6-30 2" fill="none" stroke="#FFF6DE" stroke-opacity=".55" stroke-width="1.6" stroke-linecap="round"/>
+                  <rect x="-10" y="-7" width="20" height="19" rx="7" fill="#F0D8A4" stroke="#8E6A34" stroke-opacity=".5"/>
+                </g>
+              </g>
+
+              <!-- Regalo verde -->
+              <g>
+                <rect x="26" y="106" width="86" height="80" rx="3" fill="url(#g-gift-green)"/>
+                <rect x="92" y="109" width="16" height="74" rx="2" fill="#000" opacity=".16"/>
+                <g fill="#F7EAD0" opacity=".4">
+                  <circle cx="36" cy="120" r="1.5"/><circle cx="52" cy="136" r="1.5"/><circle cx="97" cy="124" r="1.5"/>
+                  <circle cx="38" cy="158" r="1.5"/><circle cx="95" cy="146" r="1.5"/><circle cx="96" cy="172" r="1.5"/>
+                </g>
+                <rect x="61" y="106" width="17" height="80" fill="url(#g-gift-cream-lid)"/>
+                <path d="M61 106v80M78 106v80" stroke="#C39A57" stroke-opacity=".55" stroke-width="1"/>
+                <rect x="19" y="88" width="100" height="22" rx="4" fill="url(#g-gift-green-lid)"/>
+                <rect x="19" y="106" width="100" height="4" fill="#0A2018" opacity=".4"/>
+                <rect x="61" y="88" width="17" height="22" fill="url(#g-gift-cream-lid)"/>
+                <g transform="translate(69.5 88)">
+                  <path d="M-1.5 3C-10-13-30-16-33-5c-2 9 13 13 32 8Z" fill="url(#g-gift-cream-lid)" stroke="#B98C4E" stroke-opacity=".55" stroke-width=".8"/>
+                  <path d="M1.5 3C10-13 30-16 33-5c2 9-13 13-32 8Z" fill="url(#g-gift-cream-lid)" stroke="#B98C4E" stroke-opacity=".55" stroke-width=".8"/>
+                  <path d="M-2 6C-7 15-14 21-24 26l10 4c8-6 14-14 17-22Z" fill="url(#g-gift-cream-lid)" stroke="#B98C4E" stroke-opacity=".55" stroke-width=".8"/>
+                  <path d="M2 6C7 15 14 21 24 26L14 30C6 24 0 16-3 8Z" fill="url(#g-gift-cream-lid)" stroke="#B98C4E" stroke-opacity=".55" stroke-width=".8"/>
+                  <rect x="-6" y="-3" width="12" height="11" rx="4" fill="#F6E7C8" stroke="#B98C4E" stroke-opacity=".55" stroke-width=".8"/>
+                </g>
+              </g>
+
+              <!-- Regalo crema con lazo rosa -->
+              <g>
+                <rect x="196" y="120" width="84" height="66" rx="3" fill="url(#g-gift-cream)"/>
+                <rect x="264" y="123" width="14" height="60" rx="2" fill="#B08A55" opacity=".22"/>
+                <g fill="#C39A57" opacity=".65">
+                  <path d="M206 134l1.2 3 3 1.2-3 1.2-1.2 3-1.2-3-3-1.2 3-1.2Z"/>
+                  <path d="M254 150l1 2.4 2.4 1-2.4 1-1 2.4-1-2.4-2.4-1 2.4-1Z"/>
+                  <path d="M205 164l1 2.4 2.4 1-2.4 1-1 2.4-1-2.4-2.4-1 2.4-1Z"/>
+                </g>
+                <rect x="231" y="120" width="17" height="66" fill="url(#g-gift-rose)"/>
+                <path d="M231 120v66M248 120v66" stroke="#8E4A48" stroke-opacity=".4" stroke-width="1"/>
+                <rect x="188" y="102" width="100" height="20" rx="4" fill="url(#g-gift-cream-lid)"/>
+                <rect x="188" y="119" width="100" height="4" fill="#7A5A32" opacity=".25"/>
+                <rect x="231" y="102" width="17" height="20" fill="url(#g-gift-rose)"/>
+                <g transform="translate(239.5 102)">
+                  <path d="M-1.5 3C-10-13-28-15-31-5c-2 8 12 12 30 8Z" fill="url(#g-gift-rose)" stroke="#8E4A48" stroke-opacity=".45" stroke-width=".8"/>
+                  <path d="M1.5 3C10-13 28-15 31-5c2 8-12 12-30 8Z" fill="url(#g-gift-rose)" stroke="#8E4A48" stroke-opacity=".45" stroke-width=".8"/>
+                  <path d="M-2 6C-7 14-13 19-22 24l9 4c8-5 13-13 16-21Z" fill="url(#g-gift-rose)" stroke="#8E4A48" stroke-opacity=".45" stroke-width=".8"/>
+                  <path d="M2 6C7 14 13 19 22 24l-9 4C5 23 0 15-3 8Z" fill="url(#g-gift-rose)" stroke="#8E4A48" stroke-opacity=".45" stroke-width=".8"/>
+                  <rect x="-6" y="-3" width="12" height="11" rx="4" fill="#F6D3CB" stroke="#8E4A48" stroke-opacity=".45" stroke-width=".8"/>
+                </g>
+              </g>
+
+              <g fill="#FFF1C9">
+                <path d="M22 62l1.5 4.2L28 67.7l-4.5 1.5L22 73.4l-1.5-4.2L16 67.7l4.5-1.5Z" opacity=".9"/>
+                <path d="M279 74l1.2 3.4 3.6 1.2-3.6 1.2-1.2 3.4-1.2-3.4-3.6-1.2 3.6-1.2Z" opacity=".8"/>
+                <path d="M272 28l.9 2.5 2.6.9-2.6.9-.9 2.5-.9-2.5-2.6-.9 2.6-.9Z" opacity=".7"/>
+              </g>
+            </svg>
+          </figure>
+
+          <span class="heart-float hf--1" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+          <span class="heart-float hf--2" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+          <span class="heart-float hf--3" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+        </div>
+      </div>
+
+      <!-- Bosque lejano -->
+      <div class="forest" aria-hidden="true">
+        <svg viewBox="0 0 1440 190" preserveAspectRatio="xMidYMax slice">
+          <g style="color:#0C2B21">
+            <use href="#i-fir" transform="translate(70 96) scale(.82)"/>
+            <use href="#i-fir" transform="translate(150 122) scale(.6)"/>
+            <use href="#i-fir" transform="translate(238 106) scale(.74)"/>
+            <use href="#i-fir" transform="translate(1190 112) scale(.7)"/>
+            <use href="#i-fir" transform="translate(1286 88) scale(.88)"/>
+            <use href="#i-fir" transform="translate(1378 116) scale(.64)"/>
+            <use href="#i-fir" transform="translate(520 132) scale(.52)"/>
+            <use href="#i-fir" transform="translate(932 134) scale(.5)"/>
+          </g>
+          <g style="color:#091F18">
+            <use href="#i-fir" transform="translate(20 150) scale(.5)"/>
+            <use href="#i-fir" transform="translate(330 142) scale(.56)"/>
+            <use href="#i-fir" transform="translate(1108 146) scale(.54)"/>
+            <use href="#i-fir" transform="translate(1420 140) scale(.56)"/>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Ola de nieve hacia la siguiente sección -->
+      <div class="wave wave--bottom hero__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path fill="currentColor" d="M0 58C170 96 330 26 540 44c220 18 330 68 548 44 160-16 250-52 352-36v58H0Z"/></svg>
+      </div>
+    </header>
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECCIÓN 2 · UNA NAVIDAD ESPECIAL
+         ══════════════════════════════════════════════════════════════ -->
+    <section class="special" id="navidad" aria-labelledby="navidad-title">
+      <span class="special__glow special__glow--a" aria-hidden="true"></span>
+      <span class="special__glow special__glow--b" aria-hidden="true"></span>
+      <svg class="pine pine--left" aria-hidden="true"><use href="#i-pine"/></svg>
+      <svg class="pine pine--right" aria-hidden="true"><use href="#i-pine"/></svg>
+      <svg class="sparkle sp--s1" aria-hidden="true"><use href="#i-sparkle"/></svg>
+      <svg class="sparkle sp--s2" aria-hidden="true"><use href="#i-sparkle"/></svg>
+      <svg class="sparkle sp--s3" aria-hidden="true"><use href="#i-sparkle"/></svg>
+      <svg class="sparkle sp--s4" aria-hidden="true"><use href="#i-sparkle"/></svg>
+
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow--ink"><span class="eyebrow__line"></span>Capítulo primero<span class="eyebrow__line"></span></p>
+          <h2 class="section-title" id="navidad-title">Una Navidad <em>especial</em></h2>
+          <svg class="orn-divider" viewBox="0 0 360 30" aria-hidden="true"><use href="#i-divider"/></svg>
+        </header>
+
+        <div class="collage">
+          <figure class="snap snap--flowers reveal">
+            <div class="snap__frame">
+              <div class="snap__photo">
+                <img src="images/2ad2efa7beda78d2c94395da1388cac4.jpg" width="736" height="736" alt="Dudu y Bubu, sonrientes, sostienen cada uno una flor amarilla sobre un fondo rosa." loading="lazy" decoding="async">
+              </div>
+              <figcaption class="snap__caption">Dudu y Bubu te traen florecitas.</figcaption>
+            </div>
+          </figure>
+
+          <blockquote class="quote reveal">
+            <span class="quote__holly" aria-hidden="true">
+              <svg viewBox="0 0 64 36"><use href="#i-holly"/></svg>
+            </span>
+            <p>De todos los regalos que podría recibir esta Navidad, <em>tú siempre serás mi favorito.</em></p>
+            <footer class="quote__foot">
+              <span class="quote__line" aria-hidden="true"></span>
+              <svg class="quote__heart" aria-hidden="true"><use href="#i-heart"/></svg>
+              <span class="quote__line" aria-hidden="true"></span>
+            </footer>
+          </blockquote>
+
+          <figure class="snap snap--claus reveal">
+            <div class="snap__frame snap__frame--round">
+              <div class="medallion">
+                <span class="medallion__cap" aria-hidden="true"></span>
+                <div class="medallion__inner">
+                  <img src="images/4810fb5e4f5ce924339b6d5441709cb5.jpg" width="1200" height="1200" alt="Dudu disfrazado de Papá Noel, con bastón de caramelo y un gran saco verde de regalos." loading="lazy" decoding="async">
+                </div>
+              </div>
+              <figcaption class="snap__caption">Y Dudu ya trae tu regalito.</figcaption>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECCIÓN 3 · NUESTRA CARTITA
+         ══════════════════════════════════════════════════════════════ -->
+    <section class="letter-section" id="carta" aria-labelledby="carta-title">
+      <div class="wave wave--top letter-section__wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path fill="currentColor" d="M0 58C170 96 330 26 540 44c220 18 330 68 548 44 160-16 250-52 352-36v58H0Z"/></svg>
+      </div>
+
+      <div class="letter-section__bg" aria-hidden="true">
+        <span class="bokeh bokeh--l1"></span>
+        <span class="bokeh bokeh--l2"></span>
+        <span class="bokeh bokeh--l3"></span>
+        <svg class="sparkle sp--l1"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--l2"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--l3"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--l4"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--l5"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--l6"><use href="#i-sparkle"/></svg>
+        <svg class="corner-pine corner-pine--left"><use href="#i-pine"/></svg>
+        <svg class="corner-pine corner-pine--right"><use href="#i-pine"/></svg>
+      </div>
+
+      <!-- Nieve cayendo tras la cartita -->
+      <div class="snow" aria-hidden="true">
+        <div class="snow__sway">
+          <span class="snow__layer snow__layer--far"></span>
+          <span class="snow__layer snow__layer--mid"></span>
+          <span class="snow__layer snow__layer--near"></span>
+        </div>
+      </div>
+
+      <!-- Velas con llama animada -->
+      <svg class="candle candle--left" viewBox="0 0 80 230" aria-hidden="true">
+        <ellipse cx="40" cy="54" rx="38" ry="52" fill="url(#g-flame-glow)"/>
+        <g class="flame">
+          <path d="M40 30c-9 12-10 20-2 30 2 2 3 3 2 3 12-8 14-20 0-33Z" fill="url(#g-flame)"/>
+          <path d="M40 48c-4 5-4 10 0 15 5-5 5-10 0-15Z" fill="#FFF7DC"/>
+        </g>
+        <rect x="39.2" y="63" width="1.6" height="10" fill="#3A2A1E"/>
+        <path d="M26 77c0-3 2-5 5-5h18c3 0 5 2 5 5v92c0 3-2 5-5 5H31c-3 0-5-2-5-5Z" fill="url(#g-candle-wax)"/>
+        <path d="M26 88c3 5 3 12 0 19ZM54 84c-3 6-2 16 0 24Z" fill="#FFF6E0" opacity=".8"/>
+        <rect x="23" y="169" width="34" height="7" rx="3.5" fill="url(#g-candle-brass)"/>
+        <path d="M32 176h16l5 21H27Z" fill="url(#g-candle-brass)"/>
+        <ellipse cx="40" cy="199" rx="26" ry="6" fill="url(#g-candle-brass)"/>
+        <ellipse cx="40" cy="197.5" rx="21" ry="3.6" fill="#F6E6C2" opacity=".5"/>
+      </svg>
+      <svg class="candle candle--right" viewBox="0 0 80 230" aria-hidden="true">
+        <ellipse cx="40" cy="54" rx="38" ry="52" fill="url(#g-flame-glow)"/>
+        <g class="flame">
+          <path d="M40 30c-9 12-10 20-2 30 2 2 3 3 2 3 12-8 14-20 0-33Z" fill="url(#g-flame)"/>
+          <path d="M40 48c-4 5-4 10 0 15 5-5 5-10 0-15Z" fill="#FFF7DC"/>
+        </g>
+        <rect x="39.2" y="63" width="1.6" height="10" fill="#3A2A1E"/>
+        <path d="M26 77c0-3 2-5 5-5h18c3 0 5 2 5 5v92c0 3-2 5-5 5H31c-3 0-5-2-5-5Z" fill="url(#g-candle-wax)"/>
+        <path d="M26 88c3 5 3 12 0 19ZM54 84c-3 6-2 16 0 24Z" fill="#FFF6E0" opacity=".8"/>
+        <rect x="23" y="169" width="34" height="7" rx="3.5" fill="url(#g-candle-brass)"/>
+        <path d="M32 176h16l5 21H27Z" fill="url(#g-candle-brass)"/>
+        <ellipse cx="40" cy="199" rx="26" ry="6" fill="url(#g-candle-brass)"/>
+        <ellipse cx="40" cy="197.5" rx="21" ry="3.6" fill="#F6E6C2" opacity=".5"/>
+      </svg>
+
+      <div class="wrap letter-section__inner">
+        <header class="section-head section-head--light reveal">
+          <p class="eyebrow eyebrow--gold"><span class="eyebrow__line"></span>Capítulo segundo<span class="eyebrow__line"></span></p>
+          <h2 class="section-title section-title--light" id="carta-title">Nuestra <em>cartita</em></h2>
+          <p class="section-sub section-sub--light">Escrita despacio, con el corazón por delante.</p>
+          <svg class="orn-divider orn-divider--light" viewBox="0 0 360 30" aria-hidden="true"><use href="#i-divider"/></svg>
+        </header>
+
+        <div class="letter-stage reveal">
+          <article class="letter" aria-label="Carta de Navidad para Luu">
+            <span class="letter__corner letter__corner--tl" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#i-corner"/></svg></span>
+            <span class="letter__corner letter__corner--tr" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#i-corner"/></svg></span>
+            <span class="letter__corner letter__corner--bl" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#i-corner"/></svg></span>
+            <span class="letter__corner letter__corner--br" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#i-corner"/></svg></span>
+
+            <!-- Sello de cera con listones -->
+            <div class="letter__seal" aria-hidden="true">
+              <span class="letter__seal-tails"></span>
+              <span class="letter__seal-disc">
+                <span class="letter__seal-letter">E</span>
+                <svg class="letter__seal-heart" viewBox="0 0 24 24"><use href="#i-heart"/></svg>
+                <span class="letter__seal-letter">L</span>
+              </span>
+            </div>
+
+            <div class="letter__sheet">
+              <header class="letter__head">
+                <svg class="letter__holly" viewBox="0 0 64 36" aria-hidden="true"><use href="#i-holly"/></svg>
+                <p class="letter__kicker">Navidad · Para ti</p>
+                <h3 class="letter__to">Para mi Luu hermosa <span class="letter__to-heart" aria-hidden="true">❤️</span></h3>
+                <span class="letter__rule" aria-hidden="true"></span>
+              </header>
+
+              <div class="letter__body">
+                <p class="letter__salute">Mi amor,</p>
+
+                <p>Esta Navidad tiene algo diferente, y es que entre tantas luces, regalos y momentos bonitos, <span class="hl">mi regalo favorito sigue siendo tenerte en mi vida.</span></p>
+
+                <p>Quiero que sepas lo muchísimo que te amo, lo feliz que me hace coincidir contigo y lo bonito que es compartir mis días a tu lado.</p>
+
+                <p>Si pudiera pedir un deseo esta Navidad, no pediría grandes cosas. Pediría <em class="ink-accent">seguir construyendo momentos contigo</em>, seguir descubriendo tu sonrisa, abrazarte en los días buenos y también en aquellos en los que el mundo parezca un poquito más difícil.</p>
+
+                <p>Quiero que nunca olvides lo especial que eres para mí. Eres esa personita que hace que hasta los días más sencillos tengan algo mágico.</p>
+
+                <p>Gracias por llegar a mi vida, por cada sonrisa, cada abrazo, cada beso y cada instante que hemos compartido.</p>
+
+                <p>Mi deseo es que esta sea una de muchísimas Navidades juntos, que algún día podamos decorar nuestro propio arbolito, preparar nuestra cena navideña y crear ese hogar lleno de amor que tanto me gustaría compartir contigo.</p>
+
+                <p class="letter__last">Te amo muchísimo, mi Luu. No sabes lo feliz que me hace tenerte.</p>
+              </div>
+
+              <footer class="letter__foot">
+                <p class="letter__wish">Feliz Navidad, mi amor. <span aria-hidden="true">🎄❤️</span></p>
+                <div class="letter__sign">
+                  <p class="letter__with">Con todo mi amor,</p>
+                  <p class="letter__signature">Tu Erasmo.</p>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <figure class="letter-photo">
+            <div class="letter-photo__frame">
+              <img src="images/63b971a2150af5854700055a02df1b0c.jpg" width="736" height="736" alt="Dudu y Bubu abrazados y compartiendo una bufanda roja y verde mientras cae la nieve; Bubu guiña un ojo." loading="lazy" decoding="async">
+            </div>
+            <figcaption>Juntitos hasta en el frío.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="wave wave--bottom letter-section__wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path fill="currentColor" d="M0 58C170 96 330 26 540 44c220 18 330 68 548 44 160-16 250-52 352-36v58H0Z"/></svg>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECCIÓN 4 · PEQUEÑOS DESEOS PARA NOSOTROS
+         ══════════════════════════════════════════════════════════════ -->
+    <section class="wishes" id="deseos" aria-labelledby="deseos-title">
+      <span class="wishes__glow wishes__glow--a" aria-hidden="true"></span>
+      <span class="wishes__glow wishes__glow--b" aria-hidden="true"></span>
+      <svg class="snowflake snowflake--a" aria-hidden="true"><use href="#i-snow"/></svg>
+      <svg class="snowflake snowflake--b" aria-hidden="true"><use href="#i-snow"/></svg>
+      <svg class="snowflake snowflake--c" aria-hidden="true"><use href="#i-snow"/></svg>
+      <svg class="sparkle sp--w1" aria-hidden="true"><use href="#i-sparkle"/></svg>
+      <svg class="sparkle sp--w2" aria-hidden="true"><use href="#i-sparkle"/></svg>
+      <svg class="sparkle sp--w3" aria-hidden="true"><use href="#i-sparkle"/></svg>
+
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow eyebrow--ink"><span class="eyebrow__line"></span>Capítulo tercero<span class="eyebrow__line"></span></p>
+          <h2 class="section-title" id="deseos-title">Pequeños deseos <em>para nosotros</em></h2>
+          <p class="section-sub">Lo que le pido a esta Navidad, sin pedir demasiado.</p>
+          <svg class="orn-divider" viewBox="0 0 360 30" aria-hidden="true"><use href="#i-divider"/></svg>
+        </header>
+
+        <ul class="wishes__grid" role="list">
+          <li class="wish reveal" style="--ribbon:#7C1E31;--ribbon-hi:#B24A5E;--d:.02s">
+            <article class="wish__card">
+              <svg class="wish__ribbon" viewBox="0 0 80 64" aria-hidden="true"><g mask="url(#ribbon-cut)"><path class="r-base" d="M38.5 62C33 48 25 28 14 5"/><path class="r-base" d="M41.5 62C47 48 55 28 66 5"/><path class="r-hi" d="M36.4 58C31.2 45 24 27 13.8 6"/><path class="r-hi" d="M43.6 58C48.8 45 56 27 66.2 6"/></g></svg>
+              <span class="wish__medal" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-hug"/></svg></span>
+              <p class="wish__no">Deseo 01</p>
+              <h3 class="wish__text">Más abrazos contigo.</h3>
+              <svg class="wish__spark" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            </article>
+          </li>
+          <li class="wish reveal" style="--ribbon:#1F4D3B;--ribbon-hi:#4E8670;--d:.08s">
+            <article class="wish__card">
+              <svg class="wish__ribbon" viewBox="0 0 80 64" aria-hidden="true"><g mask="url(#ribbon-cut)"><path class="r-base" d="M38.5 62C33 48 25 28 14 5"/><path class="r-base" d="M41.5 62C47 48 55 28 66 5"/><path class="r-hi" d="M36.4 58C31.2 45 24 27 13.8 6"/><path class="r-hi" d="M43.6 58C48.8 45 56 27 66.2 6"/></g></svg>
+              <span class="wish__medal" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-camera"/></svg></span>
+              <p class="wish__no">Deseo 02</p>
+              <h3 class="wish__text">Más sábados que se conviertan en recuerdos.</h3>
+              <svg class="wish__spark" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            </article>
+          </li>
+          <li class="wish reveal" style="--ribbon:#B57472;--ribbon-hi:#E3B0A9;--d:.14s">
+            <article class="wish__card">
+              <svg class="wish__ribbon" viewBox="0 0 80 64" aria-hidden="true"><g mask="url(#ribbon-cut)"><path class="r-base" d="M38.5 62C33 48 25 28 14 5"/><path class="r-base" d="M41.5 62C47 48 55 28 66 5"/><path class="r-hi" d="M36.4 58C31.2 45 24 27 13.8 6"/><path class="r-hi" d="M43.6 58C48.8 45 56 27 66.2 6"/></g></svg>
+              <span class="wish__medal" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-kiss"/></svg></span>
+              <p class="wish__no">Deseo 03</p>
+              <h3 class="wish__text">Más sonrisas y besitos.</h3>
+              <svg class="wish__spark" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            </article>
+          </li>
+          <li class="wish reveal" style="--ribbon:#B98C4E;--ribbon-hi:#EBD3A2;--d:.02s">
+            <article class="wish__card">
+              <svg class="wish__ribbon" viewBox="0 0 80 64" aria-hidden="true"><g mask="url(#ribbon-cut)"><path class="r-base" d="M38.5 62C33 48 25 28 14 5"/><path class="r-base" d="M41.5 62C47 48 55 28 66 5"/><path class="r-hi" d="M36.4 58C31.2 45 24 27 13.8 6"/><path class="r-hi" d="M43.6 58C48.8 45 56 27 66.2 6"/></g></svg>
+              <span class="wish__medal" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-plane"/></svg></span>
+              <p class="wish__no">Deseo 04</p>
+              <h3 class="wish__text">Más aventuras juntos.</h3>
+              <svg class="wish__spark" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            </article>
+          </li>
+          <li class="wish reveal" style="--ribbon:#7C1E31;--ribbon-hi:#B24A5E;--d:.08s">
+            <article class="wish__card">
+              <svg class="wish__ribbon" viewBox="0 0 80 64" aria-hidden="true"><g mask="url(#ribbon-cut)"><path class="r-base" d="M38.5 62C33 48 25 28 14 5"/><path class="r-base" d="M41.5 62C47 48 55 28 66 5"/><path class="r-hi" d="M36.4 58C31.2 45 24 27 13.8 6"/><path class="r-hi" d="M43.6 58C48.8 45 56 27 66.2 6"/></g></svg>
+              <span class="wish__medal" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-tree"/></svg></span>
+              <p class="wish__no">Deseo 05</p>
+              <h3 class="wish__text">Más Navidades compartidas.</h3>
+              <svg class="wish__spark" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            </article>
+          </li>
+          <li class="wish reveal" style="--ribbon:#1F4D3B;--ribbon-hi:#4E8670;--d:.14s">
+            <article class="wish__card">
+              <svg class="wish__ribbon" viewBox="0 0 80 64" aria-hidden="true"><g mask="url(#ribbon-cut)"><path class="r-base" d="M38.5 62C33 48 25 28 14 5"/><path class="r-base" d="M41.5 62C47 48 55 28 66 5"/><path class="r-hi" d="M36.4 58C31.2 45 24 27 13.8 6"/><path class="r-hi" d="M43.6 58C48.8 45 56 27 66.2 6"/></g></svg>
+              <span class="wish__medal" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-home"/></svg></span>
+              <p class="wish__no">Deseo 06</p>
+              <h3 class="wish__text">Un futuro bonito de la mano.</h3>
+              <svg class="wish__spark" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            </article>
+          </li>
+        </ul>
+
+        <p class="wishes__after reveal">Y un etcétera infinito contigo. <span aria-hidden="true">❤️</span></p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECCIÓN 5 · CIERRE EMOTIVO
+         ══════════════════════════════════════════════════════════════ -->
+    <section class="finale" id="cierre" aria-labelledby="cierre-title">
+      <div class="wave wave--top finale__wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none"><path fill="currentColor" d="M0 58C170 96 330 26 540 44c220 18 330 68 548 44 160-16 250-52 352-36v58H0Z"/></svg>
+      </div>
+
+      <div class="finale__bg" aria-hidden="true">
+        <span class="bokeh bokeh--f1"></span>
+        <span class="bokeh bokeh--f2"></span>
+        <span class="bokeh bokeh--f3"></span>
+        <svg class="sparkle sp--f1"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--f2"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--f3"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--f4"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--f5"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--f6"><use href="#i-sparkle"/></svg>
+        <svg class="sparkle sp--f7"><use href="#i-sparkle"/></svg>
+      </div>
+
+      <!-- Nieve de la escena final -->
+      <div class="snow" aria-hidden="true">
+        <div class="snow__sway">
+          <span class="snow__layer snow__layer--far"></span>
+          <span class="snow__layer snow__layer--mid"></span>
+          <span class="snow__layer snow__layer--near"></span>
+        </div>
+      </div>
+
+      <svg class="lights lights--finale" viewBox="0 0 1440 130" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+        <path class="lights__wire" d="M0 8Q240 150 480 8Q720 150 960 8Q1200 150 1440 8" fill="none" stroke-width="2.4"/>
+        <g class="lights__bulbs">
+          <use href="#i-bulb" class="bulb b-cream" transform="translate(72 44)"/>
+          <use href="#i-bulb" class="bulb b-gold" transform="translate(144 68)"/>
+          <use href="#i-bulb" class="bulb b-amber" transform="translate(240 79)"/>
+          <use href="#i-bulb" class="bulb b-rose" transform="translate(336 68)"/>
+          <use href="#i-bulb" class="bulb b-gold" transform="translate(408 44)"/>
+          <use href="#i-bulb" class="bulb b-cream" transform="translate(552 44)"/>
+          <use href="#i-bulb" class="bulb b-rose" transform="translate(624 68)"/>
+          <use href="#i-bulb" class="bulb b-gold" transform="translate(720 79)"/>
+          <use href="#i-bulb" class="bulb b-amber" transform="translate(816 68)"/>
+          <use href="#i-bulb" class="bulb b-rose" transform="translate(888 44)"/>
+          <use href="#i-bulb" class="bulb b-gold" transform="translate(1032 44)"/>
+          <use href="#i-bulb" class="bulb b-cream" transform="translate(1104 68)"/>
+          <use href="#i-bulb" class="bulb b-amber" transform="translate(1200 79)"/>
+          <use href="#i-bulb" class="bulb b-cream" transform="translate(1296 68)"/>
+          <use href="#i-bulb" class="bulb b-gold" transform="translate(1368 44)"/>
+        </g>
+      </svg>
+
+      <div class="wrap finale__inner">
+        <div class="finale__visual reveal">
+          <span class="finale__halo" aria-hidden="true"></span>
+          <figure class="arch finale__arch">
+            <div class="arch__ring">
+              <div class="arch__mat">
+                <img src="images/images.jpg" width="415" height="739" alt="Dudu y Bubu sostienen juntos un corazón rosa entre pequeños corazones flotantes." loading="lazy" decoding="async">
+              </div>
+            </div>
+            <span class="finale__star" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg></span>
+            <svg class="finale__holly" viewBox="0 0 64 36" aria-hidden="true"><use href="#i-holly"/></svg>
+          </figure>
+          <span class="heart-float hf--f1" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+          <span class="heart-float hf--f2" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+          <span class="heart-float hf--f3" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+          <span class="heart-float hf--f4" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+        </div>
+
+        <div class="finale__copy">
+          <p class="eyebrow eyebrow--gold finale__eyebrow reveal"><span class="eyebrow__line"></span>El último capítulo<span class="eyebrow__line"></span></p>
+          <h2 class="finale__title reveal" id="cierre-title">
+            Mi deseo de Navidad
+            <span class="finale__title-script">eres tú, Luu.</span>
+          </h2>
+          <p class="finale__text reveal">Te amo hoy, mañana y en todas las Navidades que nos esperan.</p>
+          <p class="finale__wish reveal">Feliz Navidad, mi niña hermosa. <span aria-hidden="true">❤️</span></p>
+
+          <div class="finale__sign reveal">
+            <div>
+              <p class="finale__with">Con todo mi amor,</p>
+              <p class="finale__name">Erasmo.</p>
+            </div>
+            <svg class="stamp" viewBox="0 0 140 140" aria-hidden="true">
+              <defs>
+                <path id="stamp-path" d="M70 70m-51 0a51 51 0 1 1 102 0a51 51 0 1 1-102 0"/>
+              </defs>
+              <circle cx="70" cy="70" r="66" fill="none" stroke="currentColor" stroke-width="1"/>
+              <circle cx="70" cy="70" r="63" fill="none" stroke="currentColor" stroke-width=".5" stroke-dasharray="1.5 3.5"/>
+              <circle cx="70" cy="70" r="36" fill="none" stroke="currentColor" stroke-width=".9"/>
+              <text font-size="9.6" letter-spacing="2.1" fill="currentColor" font-family="'Lora', Georgia, serif" font-weight="500">
+                <textPath href="#stamp-path" startOffset="3%">FELIZ NAVIDAD · CON AMOR · PARA LUU ·</textPath>
+              </text>
+              <use href="#i-heart" x="55" y="54" width="30" height="30"/>
+              <path d="M70 46l2.6 6.4 6.4 2.6-6.4 2.6L70 64l-2.6-6.4L61 55l6.4-2.6Z" fill="currentColor" opacity="0"/>
+            </svg>
+          </div>
+
+          <div class="finale__actions reveal">
+            <a class="btn btn--ghost" href="#inicio">
+              <svg class="btn__icon" aria-hidden="true"><use href="#i-gift"/></svg>
+              <span>Volver a abrir mi regalito</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paisaje nevado -->
+      <div class="finale__land" aria-hidden="true">
+        <svg viewBox="0 0 1440 250" preserveAspectRatio="xMidYMax slice">
+          <g style="color:#0E2E24" opacity=".85">
+            <use href="#i-fir" transform="translate(88 70) scale(.78)"/>
+            <use href="#i-fir" transform="translate(182 106) scale(.58)"/>
+            <use href="#i-fir" transform="translate(1262 84) scale(.84)"/>
+            <use href="#i-fir" transform="translate(1352 112) scale(.62)"/>
+            <use href="#i-fir" transform="translate(586 128) scale(.5)"/>
+            <use href="#i-fir" transform="translate(846 132) scale(.46)"/>
+          </g>
+          <path d="M0 170C220 118 390 142 620 172c250 32 430-20 820-26v104H0Z" fill="#1B2A24"/>
+          <path d="M0 186C220 134 390 158 620 188c250 32 430-20 820-26v88H0Z" fill="#3A1521" opacity=".92"/>
+          <g style="color:#12271F">
+            <use href="#i-fir" transform="translate(54 142) scale(.5)"/>
+            <use href="#i-fir" transform="translate(292 152) scale(.42)"/>
+            <use href="#i-fir" transform="translate(1158 140) scale(.54)"/>
+            <use href="#i-fir" transform="translate(1402 148) scale(.46)"/>
+          </g>
+          <path d="M0 206c260-36 470 18 760 6 240-10 430-38 680-16v54H0Z" fill="#1C0811"/>
+          <g fill="#FFD98A">
+            <circle cx="88" cy="118" r="2.2"/><circle cx="72" cy="146" r="1.8"/><circle cx="96" cy="152" r="1.6"/>
+            <circle cx="1262" cy="128" r="2.2"/><circle cx="1248" cy="158" r="1.7"/><circle cx="1276" cy="164" r="1.5"/>
+            <circle cx="1158" cy="168" r="1.8"/><circle cx="1174" cy="176" r="1.4"/>
+          </g>
+        </svg>
+      </div>
+
+      <footer class="footer">
+        <p class="footer__script">Merry Christmas, My Luu</p>
+        <p class="footer__note">Hecho a mano, con muchísimo amor · <span>Erasmo para Luu</span> · Navidad 🎄</p>
+      </footer>
+    </section>
+
+  </main>
+
+</body>
+</html>
